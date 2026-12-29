@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-blue: #0b4f9c;
+    --brand-blue-hover: #1366c2;
+    --brand-blue-deep: #083a75;
+    --brand-green: #15803d;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}

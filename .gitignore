@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Build outputs
+client/dist/
+client/build/
+dist/
+build/
+coverage/
+
+# Uploads & logs
+server/uploads/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Temporary / cache files
+*.tmp
+*.temp
+.cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Oversized raw source PDFs exceeding GitHub's 100 MB file limit (kept locally)
+# Extracted product & machinery photos are included under client/public/assets/media/
+details/bluemoon sample images 2.pdf
+details/ilovepdf_merged.pdf
